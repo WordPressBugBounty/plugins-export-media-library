@@ -4,45 +4,45 @@
 
 namespace Composer\Autoload;
 
-class ComposerStaticInitc44d82a0e8525855ef4646d63753e583
+class ComposerStaticInit60f59975cd152be4598cb7a93d448fce
 {
     public static $files = array (
         '0e6d7bf4a5811bfa5cf40c5ccd6fae6a' => __DIR__ . '/..' . '/symfony/polyfill-mbstring/bootstrap.php',
     );
 
     public static $prefixLengthsPsr4 = array (
-        'Z' => 
+        'Z' =>
         array (
             'ZipStream\\' => 10,
         ),
-        'S' => 
+        'S' =>
         array (
             'Symfony\\Polyfill\\Mbstring\\' => 26,
         ),
-        'P' => 
+        'P' =>
         array (
             'Psr\\Http\\Message\\' => 17,
         ),
-        'M' => 
+        'M' =>
         array (
             'MyCLabs\\Enum\\' => 13,
         ),
     );
 
     public static $prefixDirsPsr4 = array (
-        'ZipStream\\' => 
+        'ZipStream\\' =>
         array (
             0 => __DIR__ . '/..' . '/maennchen/zipstream-php/src',
         ),
-        'Symfony\\Polyfill\\Mbstring\\' => 
+        'Symfony\\Polyfill\\Mbstring\\' =>
         array (
             0 => __DIR__ . '/..' . '/symfony/polyfill-mbstring',
         ),
-        'Psr\\Http\\Message\\' => 
+        'Psr\\Http\\Message\\' =>
         array (
             0 => __DIR__ . '/..' . '/psr/http-message/src',
         ),
-        'MyCLabs\\Enum\\' => 
+        'MyCLabs\\Enum\\' =>
         array (
             0 => __DIR__ . '/..' . '/myclabs/php-enum/src',
         ),
@@ -60,10 +60,10 @@ class ComposerStaticInitc44d82a0e8525855ef4646d63753e583
     public static function getInitializer(ClassLoader $loader)
     {
         return \Closure::bind(function () use ($loader) {
-            $loader->prefixLengthsPsr4 = ComposerStaticInitc44d82a0e8525855ef4646d63753e583::$prefixLengthsPsr4;
-            $loader->prefixDirsPsr4 = ComposerStaticInitc44d82a0e8525855ef4646d63753e583::$prefixDirsPsr4;
-            $loader->fallbackDirsPsr4 = ComposerStaticInitc44d82a0e8525855ef4646d63753e583::$fallbackDirsPsr4;
-            $loader->classMap = ComposerStaticInitc44d82a0e8525855ef4646d63753e583::$classMap;
+            $loader->prefixLengthsPsr4 = ComposerStaticInit60f59975cd152be4598cb7a93d448fce::$prefixLengthsPsr4;
+            $loader->prefixDirsPsr4 = ComposerStaticInit60f59975cd152be4598cb7a93d448fce::$prefixDirsPsr4;
+            $loader->fallbackDirsPsr4 = ComposerStaticInit60f59975cd152be4598cb7a93d448fce::$fallbackDirsPsr4;
+            $loader->classMap = ComposerStaticInit60f59975cd152be4598cb7a93d448fce::$classMap;
 
         }, null, ClassLoader::class);
     }
