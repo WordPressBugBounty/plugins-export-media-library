@@ -1,10 +1,10 @@
 === Export Media Library ===
 Contributors: andrej.pavlovic
 Tags: export media library, download media library, media library, export, download
-Requires at least: 4.7.10
+Requires at least: 5.2
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 4.0.5
+Stable tag: 5.0.0
 License: GPLv3
 License URI: http://www.gnu.org/licenses/gpl-3.0.html
 
@@ -30,6 +30,9 @@ Please try using the [7-Zip](https://www.7-zip.org/) extractor utility if you ar
 1. Export Media Library admin page
 
 == Changelog ==
+
+= 5.0.0 =
+* Added runtime selection of ZipStream 2 for PHP 7.4-8.2 and 32-bit PHP 8.3+, or ZipStream 3 for 64-bit PHP 8.3+.
 
 = 4.0.5 =
 * Fixed uploads directory matching in nested exports
